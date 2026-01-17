@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestione Turni Laboratorio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Gestione turni laboratorio</h1>
+
+        <h3>Creazione Turno</h3>
+        <input type="text" id="orario" placeholder="es. 08-09">
+        <input type="text" id="studenti" placeholder="es. S01, S02, S03">
+        <button onclick="aggiungiTurno()">Aggiungi</button>
+
+        <h3>Operazioni</h3>
+        <input type="text" id="cerca" placeholder="Cerca studente">
+        <button onclick="cercaStudente()">Cerca</button>
+        <br>
+        <input type="text" id="turnoOp" placeholder="Orario turno">
+        <input type="text" id="studenteOp" placeholder="nome studente">
+        <button onclick="aggiungiStudente()">Aggiungi studente</button>
+        <button onclick="rimuoviStudente()">Rimuovi studente</button>
+
+        <h3>Analisi Dati</h3>
+        <button onclick="mostraTurni()">Mostra turni</button>
+        <button onclick="mostraStats()">Statistiche</button>
+        <button onclick="turnoMax()">Turno massimo</button>
+
+    <div id="risultato"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
